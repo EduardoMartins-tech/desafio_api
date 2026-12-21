@@ -61,7 +61,7 @@ Usei uma analogia: **o servidor é um restaurante e eu sou o cliente pedindo um 
 
 ### ✅ Degrau 0: o desenho
 
-Cliente e servidor, uma seta de ida (o pedido) e uma de volta (a resposta), e o que pode falhar em cada uma.
+Cliente e servidor, uma seta de ida (o pedido) e uma de volta (a resposta), e o que pode falhar em cada uma. (desenvolvido no batepapo)
 
 ### ✅ Degrau 1: pedir e ver se o lanche veio
 
